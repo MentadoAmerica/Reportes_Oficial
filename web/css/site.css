@@ -1,0 +1,592 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+/* Fondo general y tipografía */
+body {
+    background-color: #fdf8f0;
+    font-family: 'Varela Round', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 0 !important;
+}
+
+/* Main container */
+main {
+    padding-top: 65px !important;
+    padding-bottom: 2rem !important;
+}
+
+/* Padding general para formularios */
+.detalle-diario-form,
+.reporte-detalles-form,
+.reporte-detalles-create {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Contenedor principal del formulario */
+.detalle-diario-form {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Botón guindo (vino) */
+.btn-guindo {
+    background-color: #800020 !important;
+    border-color: #800020 !important;
+    color: white !important;
+    font-weight: bold;
+}
+.btn-guindo:hover {
+    background-color: #a00028 !important;
+    border-color: #a00028 !important;
+}
+
+/* Enfoque de campos de formulario */
+.form-control:focus {
+    border-color: #800020 !important;
+    box-shadow: 0 0 5px rgba(128,0,32,0.3) !important;
+}
+
+/* Tablas: cabecera guindo y filas alternas beige */
+.table thead {
+    background-color: #800020 !important;
+    color: white !important;
+}
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #f9e4d4 !important;
+}
+
+/* Etiquetas de campos */
+label {
+    font-weight: 600 !important;
+    color: #5a3a2a !important;
+}
+
+/* Alertas informativas */
+.alert-info {
+    background-color: #e6ccb3 !important;
+    border-color: #d4a373 !important;
+    color: #5a3a2a !important;
+}
+
+/* Panel de resumen (para vista de detalle y formulario) */
+.panel-guindo {
+    background-color: #f9e4d4;
+    border-left: 5px solid #800020;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.panel-guindo h3 {
+    margin-top: 0;
+    color: #800020;
+}
+
+/* Etiquetas de información en vista de detalle */
+.info-label {
+    font-weight: bold;
+    color: #5a3a2a;
+}
+
+/* Contenedor de reporte (vista de detalle) */
+.reporte-container {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+/* ============================================
+   BARRA DE NAVEGACIÓN - ESTILOS COMPLETAMENTE FIJOS
+   ============================================ */
+
+/* Estilos generales - ALTURA FIJA */
+.navbar {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+    padding: 0.75rem 1.5rem !important;
+    height: 65px !important;
+    line-height: 65px !important;
+    flex-wrap: nowrap !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 1030 !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.navbar.navbar-dark {
+    background-color: #611232 !important;
+}
+
+/* Brand de la navbar - SIN FLEX */
+.navbar-brand {
+    font-weight: 700 !important;
+    font-size: 1.2rem !important;
+    letter-spacing: -0.3px !important;
+    padding: 0 !important;
+    margin: 0 2rem 0 0 !important;
+    color: #fdf8f0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    height: 50px !important;
+    line-height: 50px !important;
+}
+
+.navbar-brand i {
+    font-size: 1.4rem !important;
+    margin-right: 8px !important;
+}
+
+.navbar-brand img {
+    height: 28px !important;
+    margin-right: 8px !important;
+}
+
+/* Contenedor de nav items - CONSISTENTE */
+.navbar-nav {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    flex: 1 !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Enlaces de navegación - TAMAÑO FIJO */
+.navbar-nav .nav-link {
+    font-weight: 500 !important;
+    padding: 0 0.8rem !important;
+    margin: 0 1px !important;
+    color: #fdf8f0 !important;
+    transition: all 0.2s ease !important;
+    border-radius: 8px !important;
+    font-size: 0.9rem !important;
+    white-space: nowrap !important;
+    height: 50px !important;
+    line-height: 50px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+}
+
+.navbar-nav .nav-link i {
+    margin-right: 5px !important;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #fff !important;
+}
+
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Menú desplegable */
+.dropdown-menu {
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    border-radius: 8px !important;
+    margin-top: 8px !important;
+    background-color: #fff !important;
+    padding: 6px 0 !important;
+    min-width: 160px !important;
+}
+
+.dropdown-item {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.8rem !important;
+    color: #333 !important;
+    transition: all 0.2s ease !important;
+}
+
+.dropdown-item i {
+    margin-right: 8px !important;
+    color: #611232 !important;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f5f0 !important;
+    color: #611232 !important;
+}
+
+.dropdown-divider {
+    margin: 4px 0 !important;
+}
+
+/* Avatar de usuario - A LA DERECHA */
+.navbar-nav.ms-auto {
+    margin-left: auto !important;
+    flex: 0 0 auto !important;
+    justify-content: flex-end !important;
+    margin-right: 1rem !important;
+}
+
+.user-avatar {
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: 50% !important;
+    background-color: #fff !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin-right: 6px !important;
+    font-weight: bold !important;
+    color: #611232 !important;
+    font-size: 0.8rem !important;
+    flex-shrink: 0 !important;
+}
+
+/* Buscador - ANCHO FIJO */
+.search-form {
+    margin-left: 1rem !important;
+    flex: 0 0 250px !important;
+    height: 50px !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.search-form .input-group {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-radius: 40px !important;
+    padding: 3px 3px !important;
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    height: 38px !important;
+}
+
+.search-form input {
+    background: transparent !important;
+    border: none !important;
+    color: white !important;
+    padding: 0.3rem 1rem !important;
+    font-size: 0.8rem !important;
+    flex: 1 !important;
+    height: 100% !important;
+    line-height: 100% !important;
+}
+
+.search-form input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.search-form input:focus {
+    background: transparent !important;
+    box-shadow: none !important;
+    color: white !important;
+    outline: none !important;
+}
+
+.search-form .input-group-text {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 0.8rem !important;
+}
+
+.search-form button {
+    background: transparent !important;
+    border: none !important;
+    color: white !important;
+    padding: 0 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    display: inline-flex !important;
+    align-items: center !important;
+}
+
+.search-form button:hover {
+    transform: scale(1.1) !important;
+}
+
+/* Botón hamburguesa */
+.navbar-toggler {
+    border: 2px solid rgba(255, 255, 255, 0.5) !important;
+    padding: 6px 8px !important;
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    margin-left: auto !important;
+}
+
+.navbar-toggler:hover {
+    border-color: white !important;
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    transform: scale(1.05) !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3) !important;
+    outline: none !important;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    width: 20px !important;
+    height: 20px !important;
+}
+
+/* Responsivo - Tablet y Móvil */
+@media (max-width: 992px) {
+    body {
+        padding-top: 70px !important;
+    }
+    
+    .navbar {
+        height: auto !important;
+        padding: 0.75rem 1rem !important;
+        flex-wrap: wrap !important;
+    }
+    
+    .navbar-brand {
+        height: auto !important;
+        line-height: normal !important;
+        font-size: 1rem !important;
+    }
+    
+    .navbar-nav {
+        flex-direction: column !important;
+        width: 100% !important;
+        margin-top: 0.5rem !important;
+    }
+    
+    .navbar-nav .nav-link {
+        height: auto !important;
+        line-height: normal !important;
+        padding: 0.5rem 1rem !important;
+        display: block !important;
+    }
+    
+    .navbar-nav.ms-auto {
+        margin-left: 0 !important;
+        flex-direction: row !important;
+        margin-top: 0.5rem !important;
+    }
+    
+    .search-form {
+        margin: 0.5rem 0 !important;
+        width: 100% !important;
+        flex: 1 !important;
+        min-width: auto !important;
+        order: -1 !important;
+    }
+    
+    .search-form .input-group {
+        background: white !important;
+    }
+    
+    .search-form input {
+        color: #333 !important;
+    }
+    
+    .search-form input::placeholder {
+        color: #999 !important;
+    }
+    
+    .search-form button {
+        color: #611232 !important;
+    }
+}
+
+/* Contenedor de la tabla con bordes redondeados y sombra */
+.grid-view {
+    background: white !important;
+    border-radius: 20px !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 30px rgba(98, 17, 50, 0.15) !important;
+    border: 1px solid #f0e0d0 !important;
+    margin-bottom: 30px !important;
+}
+
+/* Layout interno del GridView */
+.grid-view .summary {
+    padding: 15px 20px !important;
+    border-bottom: 1px solid #f0e0d0 !important;
+    color: #621132 !important;
+    font-size: 14px !important;
+    background-color: white !important;
+    font-family: 'Varela Round', sans-serif !important;
+}
+
+/* Estilos de filas de tabla */
+.table tbody tr:hover {
+    background-color: #f9e4d4 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #fdf8f4 !important;
+}
+
+.table tbody td {
+    padding: 12px !important;
+    vertical-align: middle !important;
+    font-family: 'Varela Round', sans-serif !important;
+}
+
+/* Paginación */
+.pagination {
+    margin: 0 !important;
+    padding: 15px 20px !important;
+    border-top: 1px solid #f0e0d0 !important;
+    justify-content: center !important;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #621132 !important;
+    border-color: #621132 !important;
+    color: white !important;
+}
+
+.pagination .page-link {
+    color: #621132 !important;
+    padding: 8px 12px !important;
+    border-radius: 5px !important;
+    margin: 0 3px !important;
+}
+
+.pagination .page-link:hover {
+    background-color: #f9e4d4 !important;
+    color: #621132 !important;
+    border-color: #d4a373 !important;
+}
+
+/* Inputs de filtro en cabecera de tabla */
+.table thead input.form-control,
+.table thead select.form-control {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    color: white !important;
+    border-radius: 5px !important;
+    padding: 5px 10px !important;
+    font-size: 12px !important;
+    margin-top: 5px !important;
+    width: 100% !important;
+}
+
+.table thead input.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.table thead input.form-control:focus,
+.table thead select.form-control:focus {
+    background-color: rgba(255, 255, 255, 0.25) !important;
+    border-color: white !important;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2) !important;
+    outline: none !important;
+}
+
+/* Cabecera de tabla mejorada */
+.table thead th {
+    padding: 15px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    font-size: 13px !important;
+    font-family: 'Varela Round', sans-serif !important;
+}
+
+/* Botones de acción en tabla */
+.table .btn-sm {
+    margin: 0 3px !important;
+    border-radius: 5px !important;
+    padding: 5px 10px !important;
+    transition: all 0.2s ease !important;
+}
+
+.table .btn-sm:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Botones de acción con colores guindo */
+.btn-view {
+    background-color: #621132 !important;
+    color: white !important;
+}
+
+.btn-view:hover {
+    background-color: #800020 !important;
+    color: white !important;
+}
+
+.btn-edit {
+    background-color: #d4a373 !important;
+    color: white !important;
+}
+
+.btn-edit:hover {
+    background-color: #e8b888 !important;
+    color: white !important;
+}
+
+.btn-delete {
+    background-color: #800020 !important;
+    color: white !important;
+}
+
+.btn-delete:hover {
+    background-color: #a00028 !important;
+    color: white !important;
+}
+
+/* Colores de texto guindo */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Varela Round', sans-serif !important;
+}
+
+.text-guindo {
+    color: #621132 !important;
+}
+
+/* Títulos con color guindo */
+h2 {
+    color: #621132 !important;
+}
+
+/* Asegurar que los inputs de filtro sean visibles */
+.grid-view .filters input.form-control,
+.grid-view .filters select.form-control {
+    display: block !important;
+    width: 100% !important;
+    height: 34px !important;
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+    line-height: 1.42857143 !important;
+    color: #555 !important;
+    background-color: #fff !important;
+    background-image: none !important;
+    border: 1px solid #d4a373 !important;
+    border-radius: 5px !important;
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075) !important;
+    font-family: 'Varela Round', sans-serif !important;
+}
+
+.grid-view .filters input.form-control:focus {
+    border-color: #621132 !important;
+    box-shadow: 0 0 5px rgba(98, 17, 50, 0.3) !important;
+}
+
+/* Alineación de números a la derecha */
+.text-right {
+    text-align: right !important;
+}
+
+/* Mostrar total de colonias */
+.grid-view .summary {
+    display: block !important;
+}
+
+/* Corrección para el contador de total */
+.summary b {
+    color: #621132 !important;
+}

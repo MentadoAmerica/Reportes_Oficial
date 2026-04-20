@@ -1,0 +1,6 @@
+array (
+  '@webroot' => 'C:/xampp/htdocs/reportesof/web',
+  '@web' => '/reportesof/web',
+  'assetManager.basePath' => 'C:\\xampp\\htdocs\\reportesof\\web\\assets',
+  'assetManager.baseUrl' => '/reportesof/web/assets',
+)
